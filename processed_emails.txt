@@ -1104,3 +1104,6 @@ FA.7A.58176.D9AA11B6@i-0505b2d270d2200a3.mta1vrest.sd.prd.sparkpost
 010001a23d4a73ec-7f675dbe-7767-4233-b1c9-6c11094db5ec-000000@email.amazonses.com
 1679193683.5662507.1796329190816@service-v2-68cddf6cb4-vkw2r
 010001a23e3e640b-04b3fa38-cf63-4a9e-93ad-04d83b8fd0d3-000000@email.amazonses.com
+NMFFDA8ae8f666-70d2-4833-9b07-5b12afaedfd30079F562adobe_corpnew_mid_prod7@mail.adobe.com
+kcmvcu17963235656406699@simplilearnmailer.com
+20261204040902.0D42CC000098@smtpgcus19-rl.pepipost.com
