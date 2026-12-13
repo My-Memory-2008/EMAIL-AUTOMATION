@@ -1,6 +1,5 @@
 kaggle
 youtube
-instagram
-facebook
 github
-chatgpt
+codeforces
+icpc
