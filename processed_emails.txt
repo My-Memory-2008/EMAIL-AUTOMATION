@@ -1475,3 +1475,7 @@ ed7c16b9-5975-961b-4a90-20af1ca150ad@us-news.alison.com
  <179800584232.368.14816065598007608333@or-mkt-pmta-int-nlb-650dc63aee37ef08.elb.us-west-2.amazonaws.com
 
  <179800584232.368.14816065598007608333@or-mkt-pmta-int-nlb-650dc63aee37ef08.elb.us-west-2.amazonaws.com
+
+ <179800584232.368.14816065598007608333@or-mkt-pmta-int-nlb-650dc63aee37ef08.elb.us-west-2.amazonaws.com
+AF.03.57604.D20AB2B6@i-00cf9fa44daa752e8.mta1vrest.sd.prd.sparkpost
+YGQZ3ZZP5VU4.5DXJYT4NWE79@bouncing.eur.iforexteam.com
